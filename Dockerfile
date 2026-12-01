@@ -17,7 +17,12 @@ LABEL org.opencontainers.image.title="euro-office (Unraid wrapper)" \
       org.opencontainers.image.licenses="AGPL-3.0-only" \
       org.opencontainers.image.vendor="junkerderprovinz"
 
-# The base image sets no USER, so these steps run as root.
+# The base image sets no USER, so these steps run as root. The upgrade takes
+# the Ubuntu fixes published since the vendor built the base, nginx among them.
+RUN apt-get update \
+ && DEBIAN_FRONTEND=noninteractive apt-get upgrade -y \
+ && rm -rf /var/lib/apt/lists/*
+
 COPY auto-tls.sh print-banner.sh /usr/local/bin/
 COPY .github/assets/banner-raw.txt /usr/local/share/banner-raw.txt
 # The vendor's start page explains the test example and the admin panel, which
