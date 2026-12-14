@@ -44,7 +44,9 @@ jobs:
   # tip of main.
   release:
     if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
-    runs-on: ubuntu-latest
+    # While GitHub's runners are all busy, GitHub-Runner sets CI_RUNNER and own
+    # events run on its fallback runner. Pull requests from forks never do.
+    runs-on: ${{ (contains(fromJSON('["push", "release", "workflow_dispatch", "schedule"]'), github.event_name) || github.event_name == 'pull_request' && github.event.pull_request.head.repo.full_name == github.repository) && vars.CI_RUNNER || 'ubuntu-latest' }}
     permissions:
       contents: read
     outputs:
@@ -387,7 +389,7 @@ jobs:
     if: ${{ !failure() && !cancelled() && vars.DOCKERHUB_USERNAME != '' && needs.merge.result == 'success' }}
     # A cosmetic sync; a refused credential here must not fail the published image.
     continue-on-error: true
-    runs-on: ubuntu-latest
+    runs-on: ${{ (contains(fromJSON('["push", "release", "workflow_dispatch", "schedule"]'), github.event_name) || github.event_name == 'pull_request' && github.event.pull_request.head.repo.full_name == github.repository) && vars.CI_RUNNER || 'ubuntu-latest' }}
     timeout-minutes: 10
     permissions:
       contents: read
