@@ -81,20 +81,27 @@ If it has earned a place on your server or computer, toss a coin to your knight:
 
 The documents in these pictures are made up.
 
-<p align="center">
-  <img src=".github/assets/screenshots/euro-office-1.png" alt="A Word document open in Euro Office inside OpenCloud, in dark mode" width="100%">
-  <br><em>A Word file from OpenCloud, open in Euro Office in the same tab</em>
-</p>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/junkerderprovinz/euro-office/main/.github/assets/screenshots/euro-office-1.png"><img src="https://raw.githubusercontent.com/junkerderprovinz/euro-office/main/.github/assets/screenshots/euro-office-1-light.png" alt="A Word document with the route for two weeks in Norway, open for editing in Euro Office inside OpenCloud" width="100%"></picture></p>
 
-<p align="center">
-  <img src=".github/assets/screenshots/euro-office-2.png" alt="A household budget spreadsheet open in Euro Office inside OpenCloud" width="100%">
-  <br><em>Spreadsheets with their formulas, edited where they are stored</em>
-</p>
+### Word files, in your browser
 
-<p align="center">
-  <img src=".github/assets/screenshots/euro-office-3.png" alt="The Euro Office start page saying the editor is ready and listing the three fields to set in OpenCloud" width="100%">
-  <br><em>The start page shows whether the editor is ready and what to enter in OpenCloud</em>
-</p>
+Euro Office edits the documents you keep in OpenCloud. You write, format and fill in tables right in the tab.
+
+<br>
+
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/junkerderprovinz/euro-office/main/.github/assets/screenshots/euro-office-2.png"><img src="https://raw.githubusercontent.com/junkerderprovinz/euro-office/main/.github/assets/screenshots/euro-office-2-light.png" alt="A household budget for January to June 2026 in Euro Office with totals and a stacked chart of the spending per month" width="100%"></picture></p>
+
+### Spreadsheets add up at home
+
+Formulas, charts and every sheet work without a cloud account. Your household budget stays in your own house.
+
+<br>
+
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/junkerderprovinz/euro-office/main/.github/assets/screenshots/euro-office-3.png"><img src="https://raw.githubusercontent.com/junkerderprovinz/euro-office/main/.github/assets/screenshots/euro-office-3-light.png" alt="The Euro Office start page saying that the editor service is ready, with the three fields to fill in for OpenCloud" width="100%"></picture></p>
+
+### Three fields, then it just works
+
+The start page tells you when the editor is ready and what to enter in OpenCloud.
 
 <br>
 
