@@ -12,11 +12,11 @@
 </p>
 
 <p align="center">
-A plug-and-play Unraid Community Applications template for <b>Euro Office</b>,
+A plug-and-play container for <b>Euro Office</b>,
 the sovereign European document server. It edits Word, Excel and PowerPoint
 files (and their OpenDocument equivalents) in the browser and plugs straight
 into <a href="https://github.com/junkerderprovinz/opencloud">OpenCloud</a> over
-WOPI. Install from the Unraid <b>Apps</b> tab, set one shared secret, done.
+WOPI. Install it, set one shared secret, done.
 </p>
 
 <br>

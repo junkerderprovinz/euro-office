@@ -12,7 +12,7 @@ ARG BASE=ghcr.io/euro-office/documentserver:latest
 FROM ${BASE}
 
 LABEL org.opencontainers.image.title="euro-office (Unraid wrapper)" \
-      org.opencontainers.image.description="One-click Euro Office document server for Unraid, ready for OpenCloud, Nextcloud and ownCloud." \
+      org.opencontainers.image.description="The Euro Office document server in one container, ready for OpenCloud, Nextcloud and ownCloud" \
       org.opencontainers.image.source="https://github.com/junkerderprovinz/euro-office" \
       org.opencontainers.image.licenses="AGPL-3.0-only" \
       org.opencontainers.image.vendor="junkerderprovinz"
